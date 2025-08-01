@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog layout where articles</title>
+    <style>
+        .blog-layout{
+            display: grid;
+            grid-template-columns: repeat(2,2fr);
+            gap: 10px;
+        }
+        .blog{
+            background-color: antiquewhite;
+            text-align: center;
+            padding: 20px;
+        }
+        footer{
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Build a blog layout where articles are aligned in grid format and the footer contains HTML entities. -->
+     <div class="blog-layout">
+        <div class="blog">blog 1</div>
+        <div class="blog">blog 2</div>
+        <div class="blog">blog 3</div>
+        <div class="blog">blog 4</div>
+     </div>
+     <footer>
+        &copy; 2025 WebNexZ &nbsp; | &amp; All rights are reserved
+     </footer>
+</body>
+</html>
